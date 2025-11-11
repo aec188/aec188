@@ -1,10 +1,3 @@
-## Hi there 👋
-
-<!--
-**aec188/aec188** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 # CAD迷你画图 - 轻量级高效CAD绘图工具
 
 ## 📌 简介
